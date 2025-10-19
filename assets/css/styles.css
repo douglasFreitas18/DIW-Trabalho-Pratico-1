@@ -1,0 +1,161 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  color: #212529;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header, footer {
+  background: #212529;
+  color: #fff;
+}
+
+header h1 {
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+header p {
+  font-size: 1rem;
+  opacity: 0.8;
+}
+
+footer {
+  margin-top: auto;
+}
+
+footer p {
+  margin-bottom: 0;
+  font-size: 0.9rem;
+}
+
+#carouselRep {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+#carouselRep img {
+  height: 420px;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.55);
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+}
+
+.carousel-caption h5 {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.carousel-caption p {
+  font-size: 1rem;
+}
+
+.card {
+  border: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-radius: 12px;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+.card-body {
+  padding: 1.25rem;
+}
+
+.card-footer {
+  background: transparent;
+  border-top: none;
+}
+
+#detalhesRepublica .card {
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+#detalhesRepublica img {
+  object-fit: cover;
+}
+
+#detalhesRepublica h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+#detalhesRepublica ul {
+  padding-left: 1.2rem;
+}
+
+#detalhesRepublica li {
+  margin-bottom: 0.4rem;
+}
+
+#detalhesRepublica .row img {
+  border-radius: 12px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+#detalhesRepublica .row img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+}
+
+.btn-primary {
+  background-color: #0d6efd;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background-color: #0b5ed7;
+}
+
+.btn-secondary {
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  #carouselRep img {
+    height: 280px;
+  }
+
+  .card-img-top {
+    height: 180px;
+  }
+
+  #detalhesRepublica h2 {
+    font-size: 1.4rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .carousel-caption {
+    font-size: 0.9rem;
+    padding: 0.5rem;
+  }
+
+  footer p {
+    font-size: 0.8rem;
+  }
+}
